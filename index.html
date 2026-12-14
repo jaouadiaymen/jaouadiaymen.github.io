@@ -66,7 +66,7 @@ h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;letter-spacing:-.02
 .btn{display:inline-block;padding:.8rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--accent);transition:transform .2s,background .2s}
 .btn.primary{background:var(--accent);color:var(--on-accent)}
 .btn:hover{transform:translateY(-2px)}
-.facts{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:1.8rem 0 0;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
+.facts{display:flex;flex-wrap:nowrap;gap:.4rem 1.4rem;margin:1.8rem 0 0;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
 .facts b{color:var(--ink)}
 
 /* frise technologies : le moment animé de la page */
@@ -175,8 +175,8 @@ body[data-sec="4"] .bg{filter:hue-rotate(-30deg)}
 .skip{position:fixed;left:1rem;top:-80px;z-index:50;background:var(--accent);color:var(--on-accent);padding:.6rem 1rem;border-radius:8px;text-decoration:none;font-weight:600}
 .skip:focus{top:calc(env(safe-area-inset-top,0px) + 8px)}
 .facts{gap:1rem 2.2rem}
-.facts li{display:flex;align-items:baseline;gap:.45rem}
-.facts b{font:800 1.9rem/1 var(--display);color:var(--accent)}
+.facts li{display:flex;align-items:center;gap:.45rem}
+.facts b{font:800 3.9rem/1 var(--display);color:var(--accent)}
 .card h3.big{font:800 2.3rem/1 var(--display);color:var(--accent);margin-bottom:.5rem}
 body[data-sec="5"]{--x1:35vw;--y1:40vh;--x2:-25vw;--y2:-45vh;--x3:-5vw;--y3:15vh}
 body[data-sec="5"] .bg{filter:hue-rotate(-10deg)}
