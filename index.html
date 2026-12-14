@@ -346,7 +346,7 @@ all.addEventListener("click",function(){
   function prog(){var h=document.documentElement.scrollHeight-innerHeight;pg.style.transform="scaleX("+(h>0?scrollY/h:0)+")";root.style.setProperty("--sy",Math.round(scrollY));}
   var fine=matchMedia('(hover:hover) and (pointer:fine)').matches,calm=!matchMedia('(prefers-reduced-motion:reduce)').matches;
   var nav=document.querySelector('.nav'),tb=document.getElementById('totop'),pr=tb.querySelector('.pg'),last=0;
-  function ui(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;nav.classList.toggle('scrolled',y>20);if(calm){if(y>last+4&&y>400)nav.classList.add('hide');else if(y<last-4)nav.classList.remove('hide');}last=y;tb.classList.toggle('show',y>600);pr.style.strokeDashoffset=(150.8*(1-(h>0?y/h:0))).toFixed(1);}
+  function ui(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;nav.classList.toggle('scrolled',y>20);last=y;tb.classList.toggle('show',y>600);pr.style.strokeDashoffset=(150.8*(1-(h>0?y/h:0))).toFixed(1);}
   addEventListener('scroll',ui,{passive:true});ui();
   nav.addEventListener('focusin',function(){nav.classList.remove('hide');});
   tb.addEventListener('click',function(){scrollTo({top:0,behavior:calm?'smooth':'auto'});});
