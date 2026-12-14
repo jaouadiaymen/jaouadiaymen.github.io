@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aymen Jaouadi – Senior Consultant .NET, SharePoint, Microsoft 365</title>
+<meta name="description" content="Team Leader and senior consultant: SharePoint, SPFx, .NET and Power Platform. 19 years of experience.">
+<link rel="alternate" hreflang="fr" href="https://jaouadiaymen.github.io/">
+<link rel="alternate" hreflang="en" href="https://jaouadiaymen.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://jaouadiaymen.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://jaouadiaymen.github.io/en/">
+<meta property="og:title" content="Aymen Jaouadi – Senior Consultant .NET, SharePoint, Microsoft 365">
+<meta property="og:description" content="Team Leader and senior consultant: SharePoint, SPFx, .NET and Power Platform. 19 years of experience.">
+<meta property="og:image" content="https://jaouadiaymen.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F5FBF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#F2F5F8;--surface:#FFFFFF;--ink:#0F2236;--muted:#55677A;--line:#D5DEE7;
+  --accent:#1F5FBF;--accent-soft:#DCE8F8;--on-accent:#FFFFFF;
+  --display:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0C1622;--surface:#132233;--ink:#E6EEF6;--muted:#93A6BA;--line:#223549;
+    --accent:#6AAAFF;--accent-soft:#17304F;--on-accent:#0C1622;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0C1622;--surface:#132233;--ink:#E6EEF6;--muted:#93A6BA;--line:#223549;
+  --accent:#6AAAFF;--accent-soft:#17304F;--on-accent:#0C1622;color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;letter-spacing:-.02em}
+.progress{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;z-index:40}
+
+/* navigation */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:60px}
+.nav .logo{font:800 1.1rem var(--display);text-decoration:none}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem;transition:color .2s}
+.nav ul a:hover{color:var(--accent)}
+.theme{border:1px solid var(--line);background:var(--surface);color:var(--ink);width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:1.05rem}
+@media(max-width:760px){.nav ul{display:none}}
+
+/* hero */
+.hero{padding:clamp(3rem,8vw,6rem) 0 3rem}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.8rem,7vw,5rem);font-weight:800}
+.mono{display:grid;place-items:center;width:72px;height:72px;margin-bottom:1.4rem;border-radius:20px;background:var(--accent);color:var(--on-accent);font:800 1.85rem/1 var(--display);letter-spacing:-.04em;box-shadow:0 0 0 6px var(--accent-soft)}
+.hero .role{font:700 clamp(1.15rem,2.4vw,1.5rem)/1.3 var(--display);color:var(--accent);margin:1rem 0}
+.hero p.lead{max-width:34rem;color:var(--muted);margin:0 0 1.6rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--accent);transition:transform .2s,background .2s}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn:hover{transform:translateY(-2px)}
+.facts{display:flex;flex-wrap:nowrap;gap:.4rem 1.4rem;margin:1.8rem 0 0;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
+.facts b{color:var(--ink)}
+
+/* technology timeline */
+.tl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:1.5rem 1.5rem 1rem}
+.tl h2{font-size:1.05rem;margin-bottom:1.1rem}
+.lane{margin-bottom:.95rem}
+.lane span{display:block;font-size:.85rem;font-weight:600;color:var(--muted);margin-bottom:.25rem}
+.track{height:14px;border-radius:7px;background:var(--accent-soft);position:relative;overflow:hidden}
+.bar{position:absolute;top:0;bottom:0;border-radius:7px;background:var(--accent);transform:scaleX(0);transform-origin:left}
+.axis{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:.4rem;margin-top:1.2rem;font-size:.8rem;color:var(--muted)}
+.tl small{display:block;margin:.6rem 0 .3rem;color:var(--muted);font-size:.78rem}
+.go .bar{animation:draw 1s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*.18s + .3s)}
+@keyframes draw{to{transform:scaleX(1)}}
+.hero .intro{opacity:0;transform:translateY(14px);animation:rise .8s .05s forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* sections */
+section.s{padding:3.5rem 0;border-top:1px solid var(--line)}
+section.s>.wrap>h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.8rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.4rem}
+.card h3{font-size:1.05rem;margin-bottom:.7rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.chips li{background:var(--accent-soft);color:var(--ink);border-radius:8px;padding:.15rem .6rem;font-size:.9rem;transition:background .2s,color .2s}
+.chips li:hover{background:var(--accent);color:var(--on-accent)}
+
+/* experience */
+.sub{color:var(--muted);margin:-1rem 0 1.4rem;max-width:40rem}
+#all{background:transparent;color:var(--accent);cursor:pointer;font:600 .95rem var(--body);padding:.5rem 1.1rem;margin-bottom:1.6rem}
+.grp{position:relative;margin-left:7px;padding:0 0 1.4rem 1.6rem;border-left:2px solid var(--line)}
+.grp:last-child{padding-bottom:0}
+.grp>header{position:relative;margin-bottom:.9rem}
+.grp>header::before{content:"";position:absolute;left:calc(-1.6rem - 9px);top:.35rem;width:16px;height:16px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.grp h3{font-size:1.35rem}
+.grp header p{margin:.15rem 0 0;color:var(--muted);font-size:.95rem}
+.grp details.job{margin-bottom:.6rem}
+details.job{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-bottom:.8rem;transition:border-color .2s}
+details.job[open]{border-color:var(--accent)}
+details.job summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:.15rem 1rem;padding:.9rem 1.2rem}
+details.job summary::-webkit-details-marker{display:none}
+details.job summary b{font:700 1.05rem var(--display)}
+details.job summary em{font-style:normal;color:var(--muted);font-size:.92rem;grid-column:1}
+details.job summary i{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;color:var(--accent);font-weight:600;white-space:nowrap}
+details.job summary::after{content:"";}
+.body{padding:0 1.2rem 1rem;animation:open .35s ease}
+@keyframes open{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.body ul{margin:0 0 .8rem;padding-left:1.2rem}
+.body li{margin-bottom:.3rem;max-width:62ch}
+.body p{margin:0;color:var(--muted);font-size:.9rem}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card p{margin:0 0 .5rem}
+.card p span{color:var(--muted)}
+.contact{text-align:left}
+.contact a.mail{font:800 clamp(1.5rem,4.5vw,2.8rem) var(--display);text-decoration:none;color:var(--accent);word-break:break-all}
+.links{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.links .btn{padding:.6rem 1.2rem}
+.ibtn{position:relative;display:inline-grid;place-items:center;width:54px;height:54px;border-radius:50%;border:2px solid var(--accent);color:var(--accent);background:var(--surface);text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.ibtn.solid{background:var(--accent);color:var(--on-accent)}
+.ibtn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ibtn:hover,.ibtn:focus-visible{background:var(--accent);color:var(--on-accent);transform:translateY(-3px)}
+.ibtn::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 10px);left:50%;translate:-50% 4px;padding:.3rem .7rem;border-radius:8px;background:var(--ink);color:var(--bg);font:600 .8rem/1.2 var(--body);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,translate .2s}
+.ibtn:hover::after,.ibtn:focus-visible::after{opacity:1;translate:-50% 0}
+@media(hover:none){.ibtn{width:auto;height:48px;padding:0 1.1rem 0 .9rem;grid-auto-flow:column;gap:.5rem;border-radius:999px}.ibtn::after{position:static;translate:none;opacity:1;background:none;color:inherit;padding:0;font-size:.9rem}}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+
+/* animated background: halos following the sections + parallax grid */
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;transition:filter 2s ease}
+.grid{position:absolute;inset:-60px 0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;background-position:0 calc(var(--sy,0) * -.12px);opacity:.55;-webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,#000,transparent);mask-image:radial-gradient(ellipse 80% 70% at 50% 35%,#000,transparent)}
+.blob{position:absolute;border-radius:50%;opacity:.16;translate:var(--x,0) var(--y,0);transition:translate 2.2s cubic-bezier(.25,.6,.25,1);will-change:transform}
+.b1{left:-10vmax;top:-10vmax;width:55vmax;height:55vmax;background:radial-gradient(circle,var(--accent) 0%,transparent 65%);--x:var(--x1,0px);--y:var(--y1,0px);animation:drift 26s ease-in-out infinite}
+.b2{right:-15vmax;bottom:-15vmax;width:50vmax;height:50vmax;background:radial-gradient(circle,var(--accent) 0%,transparent 65%);--x:var(--x2,0px);--y:var(--y2,0px);animation:drift 32s ease-in-out infinite reverse}
+.b3{left:30vw;top:30vh;width:38vmax;height:38vmax;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 45%,#19B5A5) 0%,transparent 65%);--x:var(--x3,0px);--y:var(--y3,0px);animation:drift 38s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(4vw,3vh) scale(1.12)}}
+body[data-sec="1"]{--x1:30vw;--y1:20vh;--x2:-20vw;--y2:-25vh;--x3:-20vw;--y3:20vh}
+body[data-sec="2"]{--x1:5vw;--y1:55vh;--x2:-40vw;--y2:-5vh;--x3:25vw;--y3:-20vh}
+body[data-sec="3"]{--x1:50vw;--y1:30vh;--x2:-10vw;--y2:-40vh;--x3:-30vw;--y3:-10vh}
+body[data-sec="4"]{--x1:20vw;--y1:60vh;--x2:-30vw;--y2:-55vh;--x3:10vw;--y3:10vh}
+body[data-sec="5"]{--x1:35vw;--y1:40vh;--x2:-25vw;--y2:-45vh;--x3:-5vw;--y3:15vh}
+body[data-sec="1"] .bg{filter:hue-rotate(22deg)}
+body[data-sec="2"] .bg{filter:hue-rotate(-18deg)}
+body[data-sec="3"] .bg{filter:hue-rotate(38deg)}
+body[data-sec="4"] .bg{filter:hue-rotate(-30deg)}
+body[data-sec="5"] .bg{filter:hue-rotate(-10deg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .blob{opacity:.26}}
+:root[data-theme="dark"] .blob{opacity:.26}
+@media(prefers-reduced-motion:reduce){.blob{animation:none;transition:none}.bg{transition:none}}
+/* interactions: magnetic button, spotlight, tilt, nav, back to top */
+.btn,.ibtn{transition-property:translate,transform,background,color;transition-duration:.2s}
+.nav{transition:transform .35s ease,box-shadow .3s}
+.nav.scrolled{box-shadow:0 6px 24px rgba(15,34,54,.08)}
+.nav ul a.on{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.card{position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%)}
+.card:hover::before{opacity:1}
+.spot{position:absolute;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;opacity:0;transition:opacity .4s;will-change:transform;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 24%,transparent),transparent 65%)}
+.top{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:25;width:52px;height:52px;border:0;border-radius:50%;background:var(--surface);color:var(--accent);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;translate:0 14px;transition:opacity .3s,translate .3s,background .2s;box-shadow:0 6px 20px rgba(15,34,54,.15)}
+.top.show{opacity:1;pointer-events:auto;translate:0 0}
+.top:hover{background:var(--accent-soft)}
+.top .ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.top .ring circle{fill:none;stroke-width:3}
+.top .ring .tr{stroke:var(--line)}
+.top .ring .pg{stroke:var(--accent);stroke-dasharray:150.8;stroke-dashoffset:150.8;stroke-linecap:round}
+.top .arr{position:relative;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){.nav,.top{transition:none}}
+/* accessibility, mobile, print, achievements */
+.skip{position:fixed;left:1rem;top:-80px;z-index:50;background:var(--accent);color:var(--on-accent);padding:.6rem 1rem;border-radius:8px;text-decoration:none;font-weight:600}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + 8px)}
+.facts{gap:1rem 2.2rem;flex-wrap:wrap}
+.facts li{display:flex;align-items:center;gap:.45rem}
+.facts b{font:800 3.9rem/1 var(--display);font-size:clamp(2.2rem,5vw,3.2rem);color:var(--accent)}
+.card h3.big{font:800 2.3rem/1 var(--display);font-size:clamp(1.7rem,4.5vw,2.3rem);overflow-wrap:anywhere;color:var(--accent);margin-bottom:.5rem}
+@media(max-width:760px){html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 108px)}.nav .wrap{flex-wrap:wrap;height:auto;padding:.5rem 0 .2rem}.nav ul{display:flex;order:3;width:100%;overflow-x:auto;gap:1.2rem;padding:.2rem 0 .5rem;scrollbar-width:none}.nav ul a{white-space:nowrap}}
+@media print{.nav,.bg,.progress,.top,.skip,.links,.btns,#all{display:none!important}body{background:#fff;color:#000;font-size:11pt}.rv{opacity:1!important;transform:none!important}.bar{transform:none!important}.card,details.job{break-inside:avoid;border-color:#ccc}}
+.rv{opacity:0;transform:translateY(12px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bar{transform:none!important;animation:none!important}
+  .hero .intro,.rv{opacity:1;transform:none;animation:none;transition:none}
+  .body{animation:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<div class="progress" id="pg"></div>
+<div class="bg" aria-hidden="true"><div class="grid"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Aymen Jaouadi</a>
+    <ul>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="../" lang="fr" hreflang="fr">FR</a></li>
+    </ul>
+    <button class="theme" id="theme" aria-label="Switch theme">◐</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="intro">
+      <div class="mono" aria-hidden="true">AJ</div>
+      <h1>Aymen Jaouadi</h1>
+      <p class="role">Team Leader and senior consultant<br>.NET, SharePoint, Microsoft 365</p>
+      <p class="lead">I design business applications on the Microsoft platform, from SharePoint workflows to SPFx and Power Platform solutions, with 19 years in the field and hands-on experience in scoping, specification and team leadership.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="#experience">See my experience</a>
+        <a class="btn" href="../CV_Aymen_JAOUADI.pdf" download>CV (PDF, in French)</a>
+      </div>
+      <ul class="facts">
+        <li><b data-count="19">19</b> years of experience</li>
+        <li><b data-count="29">29</b> assignments delivered</li>
+        <li><b data-count="10">10</b> projects at EDF since 2017</li>
+      </ul>
+    </div>
+
+    <div class="tl rv in" id="tl" role="img" aria-label="Timeline of the technologies used from 2006 to 2026: .NET since 2006, SharePoint since 2013, SPFx and React since 2017, Power Platform since 2022">
+      <h2>19 years of Microsoft technologies</h2>
+      <div class="lane"><span>.NET and C#</span><div class="track"><div class="bar" style="--i:0;left:0;width:100%"></div></div></div>
+      <div class="lane"><span>PHP and Joomla</span><div class="track"><div class="bar" style="--i:1;left:0;width:15%"></div></div></div>
+      <div class="lane"><span>Scoping and Team Lead</span><div class="track"><div class="bar" style="--i:2;left:35%;width:20%"></div></div></div>
+      <div class="lane"><span>SharePoint</span><div class="track"><div class="bar" style="--i:3;left:35%;width:65%"></div></div></div>
+      <div class="lane"><span>SPFx, React, TypeScript</span><div class="track"><div class="bar" style="--i:4;left:55%;width:45%"></div></div></div>
+      <div class="lane"><span>Power Platform</span><div class="track"><div class="bar" style="--i:5;left:80%;width:20%"></div></div></div>
+      <div class="axis" aria-hidden="true"><span>2006</span><span>2010</span><span>2014</span><span>2018</span><span>2022</span><span>2026</span></div>
+      <small>Indicative periods, drawn from my assignments.</small>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="achievements">
+  <div class="wrap">
+    <h2>Key achievements</h2>
+    <p class="sub">Three dimensions that sum up 19 years of experience: designing solutions, mastering varied technology environments and addressing different business challenges.</p>
+    <div class="skills">
+      <div class="card rv">
+        <h3 class="big">19 years</h3>
+        <h3>Software engineering and design</h3>
+        <p>From needs analysis to production, design, development and evolution of business applications, collaborative portals and tailor-made solutions. An experience that covers technical delivery as well as scoping, specifications and team support.</p>
+        <ul class="chips">
+          <li>Analysis &amp; scoping</li><li>Design</li><li>Development</li><li>Team Lead</li>
+        </ul>
+      </div>
+      <div class="card rv">
+        <h3 class="big">Multi-technology</h3>
+        <h3>Broad expertise across the Microsoft ecosystem</h3>
+        <p>A practice built alongside the evolution of Microsoft platforms: .NET development, on-premises and Online SharePoint solutions, modernization with SPFx and React, and process automation with Microsoft 365 and Power Platform. Complementary experience in databases, reporting and API integration.</p>
+        <ul class="chips">
+          <li>.NET / C#</li><li>SharePoint</li><li>Microsoft 365</li><li>SPFx / React</li><li>Power Platform</li><li>SQL Server</li><li>REST API</li>
+        </ul>
+      </div>
+      <div class="card rv">
+        <h3 class="big">Multi-domain</h3>
+        <h3>Solutions serving a wide range of business domains</h3>
+        <p>Work across varied functional contexts, alongside users and business teams: human resources, banking and finance, debt collection, mobility, construction-site management, collaborative innovation, access management, quality and operational steering.</p>
+        <ul class="chips">
+          <li>Human resources</li><li>Banking &amp; finance</li><li>Debt collection</li><li>Mobility</li><li>Construction sites</li><li>Innovation</li><li>Access management</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card rv"><h3>Microsoft 365 and SharePoint</h3><ul class="chips"><li>SharePoint 2010 to SE</li><li>SharePoint Online</li><li>Power Platform</li><li>Power Automate</li><li>Entra ID</li><li>Timer Jobs</li><li>Workflow Manager</li></ul></div>
+      <div class="card rv"><h3>SharePoint development</h3><ul class="chips"><li>SPFx</li><li>React</li><li>PnPjs</li><li>CSOM</li><li>JSOM</li><li>REST API</li><li>SharePoint Designer</li><li>PnP PowerShell</li></ul></div>
+      <div class="card rv"><h3>.NET</h3><ul class="chips"><li>C#</li><li>VB.NET</li><li>.NET 2.0 to 4.8</li><li>ASP.NET MVC</li><li>WPF</li><li>WinForms</li><li>LINQ</li><li>Entity Framework</li><li>WCF</li></ul></div>
+      <div class="card rv"><h3>Web and front-end</h3><ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>HTML5/CSS3</li><li>jQuery</li><li>Bootstrap</li><li>AngularJS</li><li>Knockout</li><li>SignalR</li><li>PHP</li></ul></div>
+      <div class="card rv"><h3>Data and reporting</h3><ul class="chips"><li>SQL Server</li><li>Oracle</li><li>MySQL</li><li>Google BigQuery</li><li>Crystal Reports</li><li>Highcharts</li><li>Chart.js</li></ul></div>
+      <div class="card rv"><h3>Tools</h3><ul class="chips"><li>Visual Studio</li><li>VS Code</li><li>Git</li><li>TFS</li><li>SVN</li><li>IIS</li><li>VMware</li><li>Hyper-V</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">19 years of assignments, from the most recent to the oldest. Every assignment is presented the same way: click to see the details.</p>
+    <button class="btn" id="all" type="button">Expand all</button>
+    <div id="jobs"></div>
+  </div>
+</section>
+
+<section class="s" id="education">
+  <div class="wrap">
+    <h2>Education and languages</h2>
+    <div class="two">
+      <div class="card rv"><h3>Certification</h3><p><b><a href="https://learn.microsoft.com/api/credentials/share/fr-fr/AymenJAOUADI-9469/6186650ECB6B59FB?sharingId=4D0ABF019FCA51B4" target="_blank" rel="noopener">Microsoft Certified: Power Platform Fundamentals</a></b><br><span>2023</span></p><p>PL-200, PL-400 and PL-600 training: Power Platform functional consultant, developer and solution architect.<br><span>2022</span></p></div>
+      <div class="card rv"><h3>Degree</h3><p><b>Engineering degree in Communications and Networks</b><br><span>National diploma, École Nationale d’Ingénieurs, 2006</span></p></div>
+      <div class="card rv"><h3>Languages</h3><p><b>Arabic</b> <span>native</span></p><p><b>French</b> <span>read, written and spoken, certified B2</span></p><p><b>English</b> <span>technical</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s contact" id="contact">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <p class="sub">Do you have a SharePoint, .NET or Power Platform assignment to fill? Get in touch.</p>
+    <a class="mail" href="mailto:a.jaouadi@gmail.com">a.jaouadi@gmail.com</a>
+    <div class="links">
+      <a class="ibtn solid" href="../CV_Aymen_JAOUADI.pdf" download data-tip="Download my CV (PDF, in French)" aria-label="Download my CV (PDF, in French)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14"/></svg></a>
+      <a class="ibtn" href="https://www.linkedin.com/in/ajaouadi/" target="_blank" rel="noopener" data-tip="LinkedIn profile" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v6M8 7.5v.01M12 17v-6m0 2.5c0-1.5 1-2.5 2.2-2.5S16 12 16 13.5V17"/></svg></a>
+      <a class="ibtn" href="https://github.com/jaouadiaymen" target="_blank" rel="noopener" data-tip="GitHub profile" aria-label="GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8l-4 4 4 4M15 8l4 4-4 4M13 6l-2 12"/></svg></a>
+      <a class="ibtn" href="https://learn.microsoft.com/api/credentials/share/fr-fr/AymenJAOUADI-9469/6186650ECB6B59FB?sharingId=4D0ABF019FCA51B4" target="_blank" rel="noopener" data-tip="Microsoft certification" aria-label="Microsoft certification"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L8 21l4-2.5 4 2.5-1-7.5"/></svg></a>
+      <a class="ibtn" href="https://wa.me/33614310457" target="_blank" rel="noopener" data-tip="Message me on WhatsApp" aria-label="Message me on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-3.600A8 8 0 1 1 8.600 19.200z"/><path d="M9 12h.01M12 12h.01M15 12h.01" stroke-width="2.4"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Aymen Jaouadi · Cergy, France</div></footer>
+<button class="top" id="totop" type="button" aria-label="Back to top"><svg class="ring" viewBox="0 0 52 52" aria-hidden="true"><circle class="tr" cx="26" cy="26" r="24"/><circle class="pg" cx="26" cy="26" r="24"/></svg><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6m0 0l-5 5m5-5l5 5"/></svg></button>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var t=localStorage.getItem("theme");if(t)root.setAttribute("data-theme",t);}catch(e){}
+  document.getElementById("theme").addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")?root.getAttribute("data-theme")==="dark":matchMedia("(prefers-color-scheme:dark)").matches;
+    var n=dark?"light":"dark";root.setAttribute("data-theme",n);
+    try{localStorage.setItem("theme",n);}catch(e){}
+  });
+
+var G=[
+["Segment Elite","Senior Consultant MS .NET / SharePoint","June 2017 – present",[
+["ASTRH, secure HR archive","EDF, DST – CSPRH","1 month",["Archiving of about 150,000 HR requests (50 GB) from the UKG PeopleDoc API to SharePoint Online.","Batch processing with error recovery and throttling management (about 100 times fewer API calls), under C2 security constraints."],"PnP PowerShell 7.4, REST API, Entra ID"],
+["COMEX Workload Plan","EDF, DSTID – Planning Department","3 months",["Migration from SQL Server to Google BigQuery through a middleware API, with more than 40 T-SQL queries converted to GoogleSQL.","HTTP data access layer (Strategy pattern), SFTP transfer with SSH key, client-side cache and parallelized API calls."],"C# .NET 4.8, jQuery, Chart.js, BigQuery"],
+["MOBI, mobility management","EDF, DIG – AMF","12 months",["SPFx application for the lifecycle of mobility requests, with workflows per service: relocation, housing, spouse employment support.","Multi-step validation, dashboard, notifications, Excel export, history and satisfaction surveys."],"SPFx, React 17, TypeScript, Fluent UI, PnPjs, Power Automate"],
+["e-FEP application audit","EDF, DPNT – DIPNN","1 month",["Application audit and presentation of the audit report."],"SharePoint"],
+["EASYFORM, training requests","EDF, DTEO – CSP RH","12 months",["Scoping, then development of the MVP and V1: individual requests, group sessions, administration and access matrix.","Timer Jobs for Excel loading, MOA reporting and archiving."],"SharePoint 2016, C#, jQuery, Chart.js, CSOM, JSOM"],
+["SI-CHANTIER, V1, V2 and V3","EDF, DPNT – DTEAM – ULM","18 months",["Specifications and development of the FNC (non-conformity report) and BPC (cross partnership review) modules, with validation workflows.","Reporting, dashboards, archiving Timer Job and corrective patch for V1."],"SharePoint 2016, C#, jQuery, Bootstrap, CSOM, JSOM"],
+["DECI v2, gifts and invitations","EDF, DECG","10 months",["Declaration of gifts and invitations offered, received or declined, including declaration on behalf of others, with thresholds and currencies per entity.","Weekly Timer Job updating entities from the GARDIAN directory."],"SharePoint 2016, C#, AngularJS, DataTables, CSOM"],
+["Datacenter Access, V1 to V2.2","EDF, DSIT","18 months",["Management of access, deliveries and exceptional access through workflows, with administrative checks for restricted-access areas.","Migration from SharePoint 2013 (V1) to 2016 (V2)."],"SharePoint 2013 and 2016, Workflow Manager, AngularJS"],
+["Colibri, partnership contracts (GCP v2)","EDF, R&D Department","8 months",["Contract and amendment records, reporting per contract and per partner, validation workflow.","Tool migrating data from Lotus Notes to SharePoint."],"SharePoint 2013, Workflow Manager, AngularJS"],
+["GAIS, inter-site support","EDF, DPNT","10 months",["Management of inter-site support missions through workflow, single or bulk entry, views by permission level.","Generation of mission letters and evaluation sheets, graphical reports."],"SharePoint 2013, Chart.js, CSOM, JSOM"],
+["ALTAREA COGEDIM intranet","Exakis","3 months",["Intranet portal on SharePoint Online and several SPFx web parts."],"SPFx, React, REST API"]]],
+["Business & Decision Tunisie","Junior Project Manager, Team Leader, Senior Consultant","April 2013 – May 2017",[
+["Core Interface Application (CIA)","Bank ABC · Junior Project Manager","3 months",["Audit and migration from Framework 2.0 to 4.5, with interoperability assemblies for C/C++ COM libraries.","Scoping, functional and detailed specifications, project follow-up."],"VB.NET, Oracle, SQL Server"],
+["Complaints workflow migration","ATB Bank","3 months",["Solution for entering and handling complaints through workflows by type (electronic banking, retail, corporate, regulatory).","Delivered as packages: branding, core, config, UI and workflow."],"SharePoint 2013, C#, SPServices.js, CSOM"],
+["Ongoing application maintenance and enhancement","Qualco France / CreanSoft · .NET Team Lead","9 months",["Follow-up of projects (DebtorWeb, QTransform, QExtract), application audits and QExtract redesign.","Development of EDI interfaces, a Word XML to PDF conversion application and a database migration for VEOLIA."],"WPF, MVVM, SQL Server, Entity Framework"],
+["CreansWEB, creditor client portal","CreanSoft","3 months",["Database design, configuration back office and front office: cases, communications, statistics.","EDI for connector generation and email sending via MailGun."],"ASP.NET MVC, Knockout, Entity Framework"],
+["WeMercure, geolocation","AIRWEB – Generali","1 month",["Desktop geolocation application, Outlook synchronization, online and offline maps, Bluetooth transfer to mobile."],"WPF, Leaflet JS, MVVM"],
+["BDEMF, economic and financial database","BEAC","9 months",["Project management, design and development of the portal: Excel batch import, dynamic templates, validation workflow.","PowerShell scripts for XML export and purge of batches."],"SharePoint 2013, ASP.NET, Knockout, SQL Server"],
+["PackOut, packaging traceability","SAGEMCOM","9 months",["Scoping, architecture, Oracle database, back office and front office for packaging and quality control operations.","Windows pre-provisioning service."],"ASP.NET MVC, SignalR, Oracle, Entity Framework"],
+["Reference management module","AIRWEB – Cofely","2 months",["Management interfaces for categories and customer cases, and JSON Web API."],"ASP.NET MVC, Knockout, SQL Server"],
+["Intranet","DELICE DANONE","3 months",["Installation of SQL Server 2012 and SharePoint 2013, search and profile services, BI Center, site template."],"SharePoint 2013, SharePoint Designer"],
+["CDI intranet, document lending","GAT","2 months",["Document lending module: lists, web parts, hold management and statistics."],"SharePoint 2010, C#"],
+["Portal redesign","CMA-CGM","2 months",["Web service importing CMS content from SharePoint, resource synchronization and CMS pages."],"ASP.NET MVC, Oracle"]]],
+["Global Soft Net","Study and Development Engineer","February 2012 – April 2013",[
+["Recouvrement Pro","Tunisie Recouvrement","14 months",["Product evolution: migration to .NET 4.0, Highcharts reporting, query optimization and receivables import optimization.","New services: RAD entry, SMS and letters, bulk processing."],"ASP.NET, SQL Server, Infragistics, Crystal Reports"]]],
+["PHP Attitude","Study and Development Engineer","May 2009 – January 2012",[
+["IdeaValue Open, participative innovation","Motivation Factory","33 months",["Moderation and user interface modules: creation wizard, CMS, reports, access rights, emailing.","Windows newsletter service; three months on site in France in 2011."],"ASP.NET, LINQ, SQL Server, DevExpress"]]],
+["Evatys","Study and Development Engineer","December 2006 – March 2009",[
+["True TimeSheet","IDM","7 months",["Scoping and development: back offices, two WCF web services, thin client, email and SMS alert service, PayPal payment."],"ASP.NET, WCF, SQL Server 2005"],
+["PHEB prototype","PHD","3 months",["Prototype of the project."],"ASP.NET, C#, ExtJS.NET"],
+["SPMF portal","SPMF","3 months",["Joomla portal: authentication, access, online recruitment, forum and mailing."],"Joomla, PHP, MySQL"],
+["AFOP portal","AFOP","3 months",["Joomla portal: authentication, surveys and offer management."],"Joomla, PHP, MySQL"]]],
+["TIPS Informatique","Final-year internship","February – June 2006",[
+["SIPPhone, IP telephony","TIPS Informatique","4 months",["IP telephony application for Pocket PC implementing the SIP protocol."],".NET Compact Framework, C#"]]]
+];
+function E(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+var out="";
+G.forEach(function(g){
+  out+='<div class="grp"><header><h3>'+E(g[0])+'</h3><p>'+E(g[1])+' · '+E(g[2])+'</p></header>';
+  g[3].forEach(function(m){
+    out+='<details class="job"><summary><b>'+E(m[0])+'</b><i>'+E(m[2])+'</i><em>'+E(m[1])+'</em></summary><div class="body"><ul>'+
+      m[3].map(function(x){return "<li>"+E(x)+"</li>";}).join("")+'</ul><p>'+E(m[4])+'</p></div></details>';
+  });
+  out+='</div>';
+});
+document.getElementById("jobs").innerHTML=out;
+var all=document.getElementById("all"),open=false;
+all.addEventListener("click",function(){
+  open=!open;
+  document.querySelectorAll("#jobs details").forEach(function(d){d.open=open;});
+  all.textContent=open?"Collapse all":"Expand all";
+});
+  requestAnimationFrame(function(){document.getElementById("tl").classList.add("go");});
+  var pg=document.getElementById("pg");
+  function prog(){var h=document.documentElement.scrollHeight-innerHeight;pg.style.transform="scaleX("+(h>0?scrollY/h:0)+")";root.style.setProperty("--sy",Math.round(scrollY));}
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches,calm=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var nav=document.querySelector('.nav'),tb=document.getElementById('totop'),pr=tb.querySelector('.pg');
+  function ui(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;nav.classList.toggle('scrolled',y>20);tb.classList.toggle('show',y>600);pr.style.strokeDashoffset=(150.8*(1-(h>0?y/h:0))).toFixed(1);}
+  addEventListener('scroll',ui,{passive:true});ui();
+  tb.addEventListener('click',function(){scrollTo({top:0,behavior:calm?'smooth':'auto'});});
+  var links=[].slice.call(document.querySelectorAll('.nav ul a'));
+  if('IntersectionObserver' in window){var lo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('main>section').forEach(function(s){lo.observe(s);});}
+  if(fine&&calm){
+    var mags=[].slice.call(document.querySelectorAll('.ibtn,.btn'));
+    addEventListener('pointermove',function(e){mags.forEach(function(m){var r=m.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),R=Math.max(r.width,r.height)/2+60;if(Math.hypot(dx,dy)<R){m.style.translate=(dx*.3).toFixed(1)+'px '+(dy*.3).toFixed(1)+'px';}else if(m.style.translate){m.style.translate='';}});},{passive:true});
+    document.querySelectorAll('.card').forEach(function(c){
+      c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%');c.style.transitionDelay='0ms';c.style.transition='transform .12s ease-out,opacity .6s';c.style.transform='perspective(800px) rotateX('+((.5-y)*8).toFixed(2)+'deg) rotateY('+((x-.5)*8).toFixed(2)+'deg) translateY(-3px)';});
+      c.addEventListener('pointerleave',function(){c.style.transition='transform .5s ease,opacity .6s';c.style.transform='';});
+    });
+    var sp=document.createElement('div');sp.className='spot';document.querySelector('.bg').appendChild(sp);
+    var tx=0,ty=0,cx=0,cy=0,run=false;
+    function loop(){cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;sp.style.transform='translate('+cx.toFixed(1)+'px,'+cy.toFixed(1)+'px)';if(Math.abs(tx-cx)+Math.abs(ty-cy)<.5){run=false;return;}requestAnimationFrame(loop);}
+    addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY;if(sp.style.opacity!=='1'){cx=tx;cy=ty;sp.style.opacity='1';}if(!run){run=true;requestAnimationFrame(loop);}},{passive:true});
+  }
+  var secs=document.querySelectorAll("main>section");
+  document.querySelectorAll('[data-count]').forEach(function(el){if(!calm)return;var n=+el.getAttribute('data-count'),t0=null;el.textContent='0';function st(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);}setTimeout(function(){requestAnimationFrame(st);},350);});
+  addEventListener('beforeprint',function(){document.querySelectorAll('#jobs details').forEach(function(d){d.open=true;});});
+  if("IntersectionObserver" in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)document.body.setAttribute("data-sec",[].indexOf.call(secs,e.target));});},{rootMargin:"-45% 0px -50% 0px"});
+    secs.forEach(function(s){so.observe(s);});
+  }
+  addEventListener("scroll",prog,{passive:true});prog();
+  var els=document.querySelectorAll(".rv:not(.in)");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12});
+    els.forEach(function(el,i){el.style.transitionDelay=(i%3)*80+"ms";io.observe(el);});
+  }else{els.forEach(function(el){el.classList.add("in");});}
+})();
+</script>
+</body>
+</html>
