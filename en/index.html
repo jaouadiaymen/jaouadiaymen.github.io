@@ -183,7 +183,7 @@ body[data-sec="5"] .bg{filter:hue-rotate(-10deg)}
 .facts b{font:800 3.9rem/1 var(--display);font-size:clamp(2.2rem,5vw,3.2rem);color:var(--accent)}
 .card h3.big{font:800 2.3rem/1 var(--display);font-size:clamp(1.7rem,4.5vw,2.3rem);overflow-wrap:anywhere;color:var(--accent);margin-bottom:.5rem}
 @media(max-width:760px){html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 108px)}.nav .wrap{flex-wrap:wrap;height:auto;padding:.5rem 0 .2rem}.nav ul{display:flex;order:3;width:100%;overflow-x:auto;gap:1.2rem;padding:.2rem 0 .5rem;scrollbar-width:none}.nav ul a{white-space:nowrap}}
-@media print{.nav,.bg,.progress,.top,.skip,.links,.btns,#all{display:none!important}body{background:#fff;color:#000;font-size:11pt}.rv{opacity:1!important;transform:none!important}.bar{transform:none!important}.card,details.job{break-inside:avoid;border-color:#ccc}}
+@media print{.nav,.bg,.progress,.top,.skip,.links,.btns,#all,#fbar{display:none!important}body{background:#fff;color:#000;font-size:11pt}.rv{opacity:1!important;transform:none!important}.bar{transform:none!important}.card,details.job{break-inside:avoid;border-color:#ccc}}
 .rv{opacity:0;transform:translateY(12px);transition:opacity .6s,transform .6s}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
@@ -192,6 +192,15 @@ body[data-sec="5"] .bg{filter:hue-rotate(-10deg)}
   .hero .intro,.rv{opacity:1;transform:none;animation:none;transition:none}
   .body{animation:none}
 }
+/* technology filter and years of practice */
+.since{display:inline-block;margin-left:.6rem;padding:.1rem .6rem;border-radius:999px;background:var(--accent-soft);color:var(--accent);font:600 .75rem var(--body);letter-spacing:0;vertical-align:middle}
+.chipb{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;display:inline-flex;gap:.35rem;align-items:baseline}
+.chipb small{opacity:.7;font-size:.75rem}
+.chips li.on{background:var(--accent);color:var(--on-accent)}
+#fbar{display:none;align-items:center;flex-wrap:wrap;gap:.8rem;margin:0 0 1.2rem;padding:.7rem 1rem;border:1px dashed var(--accent);border-radius:12px}
+#fbar.show{display:flex}
+#fbar button{font:600 .9rem var(--body);color:var(--accent);background:none;border:1px solid var(--accent);border-radius:999px;padding:.2rem .8rem;cursor:pointer}
+details.job[hidden],.grp[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -284,13 +293,14 @@ body[data-sec="5"] .bg{filter:hue-rotate(-10deg)}
 <section class="s" id="skills">
   <div class="wrap">
     <h2>Skills</h2>
+    <p class="sub">Click a technology to see only the assignments that used it.</p>
     <div class="skills">
-      <div class="card rv"><h3>Microsoft 365 and SharePoint</h3><ul class="chips"><li>SharePoint 2010 to SE</li><li>SharePoint Online</li><li>Power Platform</li><li>Power Automate</li><li>Entra ID</li><li>Timer Jobs</li><li>Workflow Manager</li></ul></div>
-      <div class="card rv"><h3>SharePoint development</h3><ul class="chips"><li>SPFx</li><li>React</li><li>PnPjs</li><li>CSOM</li><li>JSOM</li><li>REST API</li><li>SharePoint Designer</li><li>PnP PowerShell</li></ul></div>
-      <div class="card rv"><h3>.NET</h3><ul class="chips"><li>C#</li><li>VB.NET</li><li>.NET 2.0 to 4.8</li><li>ASP.NET MVC</li><li>WPF</li><li>WinForms</li><li>LINQ</li><li>Entity Framework</li><li>WCF</li></ul></div>
-      <div class="card rv"><h3>Web and front-end</h3><ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>HTML5/CSS3</li><li>jQuery</li><li>Bootstrap</li><li>AngularJS</li><li>Knockout</li><li>SignalR</li><li>PHP</li></ul></div>
-      <div class="card rv"><h3>Data and reporting</h3><ul class="chips"><li>SQL Server</li><li>Oracle</li><li>MySQL</li><li>Google BigQuery</li><li>Crystal Reports</li><li>Highcharts</li><li>Chart.js</li></ul></div>
-      <div class="card rv"><h3>Tools</h3><ul class="chips"><li>Visual Studio</li><li>VS Code</li><li>Git</li><li>TFS</li><li>SVN</li><li>IIS</li><li>VMware</li><li>Hyper-V</li></ul></div>
+      <div class="card rv"><h3>Microsoft 365 and SharePoint<span class="since">Since 2013</span></h3><ul class="chips"><li>SharePoint 2010 to SE</li><li>SharePoint Online</li><li>Power Platform</li><li>Power Automate</li><li>Entra ID</li><li>Timer Jobs</li><li>Workflow Manager</li></ul></div>
+      <div class="card rv"><h3>SharePoint development<span class="since">Since 2013</span></h3><ul class="chips"><li>SPFx</li><li>React</li><li>PnPjs</li><li>CSOM</li><li>JSOM</li><li>REST API</li><li>SharePoint Designer</li><li>PnP PowerShell</li></ul></div>
+      <div class="card rv"><h3>.NET<span class="since">Since 2006</span></h3><ul class="chips"><li>C#</li><li>VB.NET</li><li>.NET 2.0 to 4.8</li><li>ASP.NET MVC</li><li>WPF</li><li>WinForms</li><li>LINQ</li><li>Entity Framework</li><li>WCF</li></ul></div>
+      <div class="card rv"><h3>Web and front-end<span class="since">Since 2006</span></h3><ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>HTML5/CSS3</li><li>jQuery</li><li>Bootstrap</li><li>AngularJS</li><li>Knockout</li><li>SignalR</li><li>PHP</li></ul></div>
+      <div class="card rv"><h3>Data and reporting<span class="since">Since 2006</span></h3><ul class="chips"><li>SQL Server</li><li>Oracle</li><li>MySQL</li><li>Google BigQuery</li><li>Crystal Reports</li><li>Highcharts</li><li>Chart.js</li></ul></div>
+      <div class="card rv"><h3>Tools<span class="since">Since 2006</span></h3><ul class="chips"><li>Visual Studio</li><li>VS Code</li><li>Git</li><li>TFS</li><li>SVN</li><li>IIS</li><li>VMware</li><li>Hyper-V</li></ul></div>
     </div>
   </div>
 </section>
@@ -300,6 +310,7 @@ body[data-sec="5"] .bg{filter:hue-rotate(-10deg)}
     <h2>Experience</h2>
     <p class="sub">19 years of assignments, from the most recent to the oldest. Every assignment is presented the same way: click to see the details.</p>
     <button class="btn" id="all" type="button">Expand all</button>
+    <div id="fbar" role="status" aria-live="polite"></div>
     <div id="jobs"></div>
   </div>
 </section>
@@ -386,7 +397,7 @@ var out="";
 G.forEach(function(g){
   out+='<div class="grp"><header><h3>'+E(g[0])+'</h3><p>'+E(g[1])+' · '+E(g[2])+'</p></header>';
   g[3].forEach(function(m){
-    out+='<details class="job"><summary><b>'+E(m[0])+'</b><i>'+E(m[2])+'</i><em>'+E(m[1])+'</em></summary><div class="body"><ul>'+
+    out+='<details class="job" data-s="'+E(m[4]).toLowerCase()+'"><summary><b>'+E(m[0])+'</b><i>'+E(m[2])+'</i><em>'+E(m[1])+'</em></summary><div class="body"><ul>'+
       m[3].map(function(x){return "<li>"+E(x)+"</li>";}).join("")+'</ul><p>'+E(m[4])+'</p></div></details>';
   });
   out+='</div>';
@@ -421,6 +432,28 @@ all.addEventListener("click",function(){
     addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY;if(sp.style.opacity!=='1'){cx=tx;cy=ty;sp.style.opacity='1';}if(!run){run=true;requestAnimationFrame(loop);}},{passive:true});
   }
   var secs=document.querySelectorAll("main>section");
+  /* filter assignments by technology */
+  var K={"sharepoint 2010 to se":"sharepoint",".net 2.0 to 4.8":".net","power platform":"power","rest api":"rest"};
+  var jd=[].slice.call(document.querySelectorAll("#jobs details")),fb=document.getElementById("fbar"),cur=null;
+  function applyF(k,label){
+    cur=k;
+    jd.forEach(function(d){var ok=!k||d.getAttribute("data-s").indexOf(k)>-1;d.hidden=!ok;d.open=!!k&&ok;});
+    document.querySelectorAll("#jobs .grp").forEach(function(g){g.hidden=!g.querySelector("details:not([hidden])");});
+    document.querySelectorAll("#skills .chips li[data-k]").forEach(function(li){var on=!!k&&li.getAttribute("data-k")===k;li.classList.toggle("on",on);li.firstChild.setAttribute("aria-pressed",String(on));});
+    if(k){var n=jd.filter(function(d){return !d.hidden;}).length;fb.innerHTML="<span>Filter: <b>"+E(label)+"</b> · "+n+" assignment"+(n>1?"s":"")+"</span><button type=\"button\" id=\"fclr\">Clear filter</button>";fb.className="show";document.getElementById("fclr").addEventListener("click",function(){applyF(null);});}else{fb.className="";fb.innerHTML="";}
+  }
+  document.querySelectorAll("#skills .chips li").forEach(function(li){
+    var tx=li.textContent,k=K[tx.toLowerCase()]||tx.toLowerCase();
+    var n=jd.filter(function(d){return d.getAttribute("data-s").indexOf(k)>-1;}).length;
+    if(!n)return;
+    li.setAttribute("data-k",k);
+    li.innerHTML='<button type="button" class="chipb" aria-pressed="false">'+E(tx)+'<small>'+n+'</small></button>';
+    li.firstChild.addEventListener("click",function(){
+      if(cur===k){applyF(null);return;}
+      applyF(k,tx);
+      fb.scrollIntoView({behavior:calm?"smooth":"auto",block:"center"});
+    });
+  });
   document.querySelectorAll('[data-count]').forEach(function(el){if(!calm)return;var n=+el.getAttribute('data-count'),t0=null;el.textContent='0';function st(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);}setTimeout(function(){requestAnimationFrame(st);},350);});
   addEventListener('beforeprint',function(){document.querySelectorAll('#jobs details').forEach(function(d){d.open=true;});});
   if("IntersectionObserver" in window){
