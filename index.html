@@ -16,6 +16,8 @@
 <meta property="og:image" content="https://jaouadiaymen.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F5FBF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aymen Jaouadi","jobTitle":"Consultant Senior .NET, SharePoint, Microsoft 365","description":"Team Leader et consultant senior .NET, SharePoint et Power Platform, 20 ans d’expérience.","url":"https://jaouadiaymen.github.io/","image":"https://jaouadiaymen.github.io/og.png","address":{"@type":"PostalAddress","addressLocality":"Cergy","addressCountry":"FR"},"sameAs":["https://www.linkedin.com/in/ajaouadi/","https://github.com/jaouadiaymen"],"knowsLanguage":["ar","fr","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"École Nationale d’Ingénieurs"},"knowsAbout":[".NET","C#","SharePoint","SharePoint Online","SPFx","React","Power Platform","Power Apps","Power Automate","PowerShell","SQL Server"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600&display=swap">
 <style>
@@ -228,7 +230,7 @@ details.job[hidden],.grp[hidden]{display:none}
       <li><a href="#contact">Contact</a></li>
       <li><a href="en/" lang="en" hreflang="en">EN</a></li>
     </ul>
-    <button class="theme" id="theme" aria-label="Changer de thème">◐</button>
+    <button class="theme" id="theme" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="display:block;margin:auto"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
   </div>
 </header>
 
@@ -464,7 +466,7 @@ all.addEventListener("click",function(){
     var n=jd.filter(function(d){return hit(d,k);}).length;
     if(!n)return;
     li.setAttribute("data-k",k);
-    li.innerHTML='<button type="button" class="chipb" aria-pressed="false">'+E(tx)+'<small>'+n+'</small></button>';
+    li.innerHTML='<button type="button" class="chipb" aria-pressed="false" aria-label="'+E(tx).replace(/"/g,"&quot;")+' ('+n+' mission'+(n>1?'s':'')+')">'+E(tx)+'<small aria-hidden="true">'+n+'</small></button>';
     li.firstChild.addEventListener("click",function(){
       if(cur===k){applyF(null);return;}
       applyF(k,tx);
