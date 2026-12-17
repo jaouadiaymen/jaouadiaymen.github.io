@@ -119,6 +119,11 @@ details.job summary::after{content:"";}
 .body ul{margin:0 0 .8rem;padding-left:1.2rem}
 .body li{margin-bottom:.3rem;max-width:62ch}
 .body p{margin:0;color:var(--muted);font-size:.9rem}
+.env{display:grid;grid-template-columns:max-content 1fr;gap:.45rem .9rem;margin:.9rem 0 0;padding-top:.8rem;border-top:1px solid var(--line);align-items:baseline}
+.env dt{font:600 .78rem var(--body);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.env dd{margin:0;display:flex;flex-wrap:wrap;gap:.3rem}
+.env dd span{background:var(--accent-soft);color:var(--ink);border-radius:6px;padding:.05rem .55rem;font-size:.84rem}
+@media(max-width:560px){.env{grid-template-columns:1fr;gap:.15rem}.env dd{margin-bottom:.5rem}}
 
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
 .card p{margin:0 0 .5rem}
@@ -396,12 +401,15 @@ var G=[
 ["SIPPhone, IP telephony","TIPS Informatique","4 months",["IP telephony application for Pocket PC implementing the SIP protocol."],"Visual Studio 2003, .NET Compact Framework 2.0, C#"]]]
 ];
 function E(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+/* assignment keywords: grouped by category, in a fixed order */
+var CAT=[["Platform",/^(sharepoint|power (platform|apps|automate)|entra|workflow manager|timer jobs|joomla|linux|nagios|voip|apache)/],["Development",/^(\.net|c#|vb\.net|asp\.net|wpf|wcf|php|javascript|powershell|pnp powershell|psframework|rest api|csom|jsom|spfx|wsp|signalr|linq$|windows service|web service|xslt|mvvm|spservices|sputility|ssh)/],["Front-end and UI",/^(react|fluent|jquery|bootstrap|angularjs|knockout|backbone|datatables|jspreadsheet|chart\.js|highcharts|fusioncharts|sweetalert2|xlsx|leaflet|modernui|extjs|devexpress|infragistics|ajax|fckeditor|obout|report viewer|crystal reports|itextsharp)/],["Data",/^(sql server|oracle|mysql|google bigquery|entity framework|ado\.net|linq to sql)/],["Tools",/^(visual studio|vs code|git$|tfs|svn|npm|yeoman|cmder)/],["AI",/^(claude|gemini|gsd|agent skills)/]];
+function env(s){var g={},o="";s.split(", ").forEach(function(t){var l=t.toLowerCase(),c=CAT.length;for(var i=0;i<CAT.length;i++){if(CAT[i][1].test(l)){c=i;break;}}(g[c]=g[c]||[]).push(t);});Object.keys(g).sort(function(a,b){return a-b;}).forEach(function(c){o+="<dt>"+E(c<CAT.length?CAT[c][0]:"Other")+"</dt><dd>"+g[c].map(function(t){return "<span>"+E(t)+"</span>";}).join("")+"</dd>";});return '<dl class="env">'+o+'</dl>';}
 var out="";
 G.forEach(function(g){
   out+='<div class="grp"><header><h3>'+E(g[0])+'</h3><p>'+E(g[1])+' · '+E(g[2])+'</p></header>';
   g[3].forEach(function(m){
     out+='<details class="job" data-s="'+E(m[4]).toLowerCase()+'"><summary><b>'+E(m[0])+'</b><i>'+E(m[2])+'</i><em>'+E(m[1])+'</em></summary><div class="body"><ul>'+
-      m[3].map(function(x){return "<li>"+E(x)+"</li>";}).join("")+'</ul><p>'+E(m[4])+'</p></div></details>';
+      m[3].map(function(x){return "<li>"+E(x)+"</li>";}).join("")+'</ul>'+env(m[4])+'</div></details>';
   });
   out+='</div>';
 });
