@@ -16,6 +16,8 @@
 <meta property="og:image" content="https://jaouadiaymen.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F5FBF">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aymen Jaouadi","jobTitle":"Senior Consultant .NET, SharePoint, Microsoft 365","description":"Team Leader and senior consultant in .NET, SharePoint and Power Platform, 20 years of experience.","url":"https://jaouadiaymen.github.io/en/","image":"https://jaouadiaymen.github.io/og.png","address":{"@type":"PostalAddress","addressLocality":"Cergy","addressCountry":"FR"},"sameAs":["https://www.linkedin.com/in/ajaouadi/","https://github.com/jaouadiaymen"],"knowsLanguage":["ar","fr","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"École Nationale d’Ingénieurs"},"knowsAbout":[".NET","C#","SharePoint","SharePoint Online","SPFx","React","Power Platform","Power Apps","Power Automate","PowerShell","SQL Server"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600&display=swap">
 <style>
@@ -206,6 +208,30 @@ body[data-sec="5"] .bg{filter:hue-rotate(-10deg)}
 #fbar.show{display:flex}
 #fbar button{font:600 .9rem var(--body);color:var(--accent);background:none;border:1px solid var(--accent);border-radius:999px;padding:.2rem .8rem;cursor:pointer}
 details.job[hidden],.grp[hidden]{display:none}
+section.contact{overflow-x:clip}
+/* pastilles proportionnelles + grille technologies par période */
+.chips li.w1{font-size:.8rem}
+.chips li.w2{font-size:.9rem;background:color-mix(in srgb,var(--accent) 16%,var(--accent-soft))}
+.chips li.w3{font-size:1rem;background:color-mix(in srgb,var(--accent) 34%,var(--accent-soft))}
+.chips li.w4{font-size:1.1rem;font-weight:600;background:color-mix(in srgb,var(--accent) 52%,var(--accent-soft))}
+.chips li.on{background:var(--accent);color:var(--on-accent)}
+.mx-wrap{margin-top:2rem;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.4rem}
+.mx-wrap h3{font-size:1.05rem;margin-bottom:.3rem}
+.mx-wrap p.note{margin:0 0 1rem;color:var(--muted);font-size:.9rem;max-width:44rem}
+.mx-scroll{overflow-x:auto;position:relative}
+.mx{border-collapse:separate;border-spacing:0 4px;width:100%;min-width:600px;font-size:.9rem}
+.mx th{font-weight:600;font-size:.78rem;color:var(--muted);text-align:center;padding:.1rem .25rem .4rem;vertical-align:bottom}
+.mx th small{display:block;font-weight:400;font-size:.72rem}
+.mx th[scope=row]{text-align:left;font-size:.9rem;font-weight:600;color:var(--ink);padding:0 .8rem 0 0;white-space:nowrap}
+.mx td{text-align:center;padding:0 2px}
+.mx td span{display:block;height:28px;line-height:28px;border-radius:6px;font-weight:600;font-size:.82rem}
+.mx td.l0 span{background:transparent;border:1px dashed var(--line)}
+.mx td.l1 span{background:var(--accent-soft);color:var(--ink)}
+.mx td.l2 span{background:color-mix(in srgb,var(--accent) 40%,var(--surface));color:var(--ink)}
+.mx td.l3 span{background:var(--accent);color:var(--on-accent)}
+.mx .mxb{font:inherit;color:inherit;background:none;border:0;padding:.1rem 0;cursor:pointer;text-align:left;border-bottom:1px dotted var(--muted)}
+.mx .mxb:hover{color:var(--accent)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -224,7 +250,7 @@ details.job[hidden],.grp[hidden]{display:none}
       <li><a href="#contact">Contact</a></li>
       <li><a href="../" lang="fr" hreflang="fr">FR</a></li>
     </ul>
-    <button class="theme" id="theme" aria-label="Switch theme">◐</button>
+    <button class="theme" id="theme" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="display:block;margin:auto"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
   </div>
 </header>
 
@@ -298,7 +324,7 @@ details.job[hidden],.grp[hidden]{display:none}
 <section class="s" id="skills">
   <div class="wrap">
     <h2>Skills</h2>
-    <p class="sub">Click a technology to see only the assignments that used it.</p>
+    <p class="sub">Click a technology to see only the assignments that used it. Chip size and tint reflect the number of assignments.</p>
     <div class="skills">
       <div class="card rv"><h3>Microsoft 365 and SharePoint<span class="since">Since 2013</span></h3><ul class="chips"><li>SharePoint 2010 to SE</li><li>SharePoint Online</li><li>Power Platform</li><li>Power Apps</li><li>Power Automate</li><li>Entra ID</li><li>Timer Jobs</li><li>Workflow Manager</li></ul></div>
       <div class="card rv"><h3>SharePoint development<span class="since">Since 2013</span></h3><ul class="chips"><li>SPFx</li><li>React</li><li>Fluent UI</li><li>CSOM</li><li>JSOM</li><li>REST API</li><li>SharePoint Designer</li><li>PnP PowerShell</li><li>PowerShell</li></ul></div>
@@ -308,6 +334,7 @@ details.job[hidden],.grp[hidden]{display:none}
       <div class="card rv"><h3>Tools<span class="since">Since 2006</span></h3><ul class="chips"><li>Visual Studio</li><li>VS Code</li><li>Git</li><li>TFS</li><li>SVN</li></ul></div>
       <div class="card rv"><h3>AI-assisted development<span class="since">Since 2026</span></h3><ul class="chips"><li>Claude</li><li>Gemini Code Assist</li><li>GSD</li><li>Agent Skills</li></ul></div>
     </div>
+    <div class="mx-wrap rv"><h3>Technologies by period</h3><p class="note">Each cell shows how many assignments in that period used the technology. Click a technology to filter the experience list.</p><div class="mx-scroll" tabindex="0" role="region" aria-label="Table of technologies used by period"><table class="mx" id="mx"></table></div></div>
   </div>
 </section>
 
@@ -454,18 +481,38 @@ all.addEventListener("click",function(){
     document.querySelectorAll("#skills .chips li[data-k]").forEach(function(li){var on=!!k&&li.getAttribute("data-k")===k;li.classList.toggle("on",on);li.firstChild.setAttribute("aria-pressed",String(on));});
     if(k){var n=jd.filter(function(d){return !d.hidden;}).length;fb.innerHTML="<span>Filter: <b>"+E(label)+"</b> · "+n+" assignment"+(n>1?"s":"")+"</span><button type=\"button\" id=\"fclr\">Clear filter</button>";fb.className="show";document.getElementById("fclr").addEventListener("click",function(){applyF(null);});}else{fb.className="";fb.innerHTML="";}
   }
+  var MX_MAX=1;document.querySelectorAll("#skills .chips li").forEach(function(li){var t=li.textContent,kk=K[t.toLowerCase()]||t.toLowerCase();MX_MAX=Math.max(MX_MAX,jd.filter(function(d){return hit(d,kk);}).length);});
   document.querySelectorAll("#skills .chips li").forEach(function(li){
     var tx=li.textContent,k=K[tx.toLowerCase()]||tx.toLowerCase();
     var n=jd.filter(function(d){return hit(d,k);}).length;
     if(!n)return;
     li.setAttribute("data-k",k);
-    li.innerHTML='<button type="button" class="chipb" aria-pressed="false">'+E(tx)+'<small>'+n+'</small></button>';
+    var r=n/MX_MAX;li.classList.add(r<.15?"w1":r<.4?"w2":r<.7?"w3":"w4");
+    li.innerHTML='<button type="button" class="chipb" aria-pressed="false" aria-label="'+E(tx).replace(/"/g,"&quot;")+' ('+n+' assignment'+(n>1?'s':'')+')">'+E(tx)+'<small aria-hidden="true">'+n+'</small></button>';
     li.firstChild.addEventListener("click",function(){
       if(cur===k){applyF(null);return;}
       applyF(k,tx);
       fb.scrollIntoView({behavior:calm?"smooth":"auto",block:"center"});
     });
   });
+  /* grille technologies par période */
+  (function(){
+    var T=document.getElementById("mx");if(!T)return;
+    var PER=["2006","2006–09","2009–12","2012–13","2013–17","2017–"],NM=["TIPS","Evatys","PHP Attitude","Global Soft Net","B&D","Segment Elite"],ROWS=[[".NET / C#",".net|c#"],["ASP.NET MVC","asp.net mvc"],["WPF","wpf"],["PHP / Joomla","php|joomla"],["JavaScript / jQuery","jquery|javascript"],["SharePoint","sharepoint"],["SPFx / React","spfx|react"],["Power Platform","power platform|power apps|power automate"],["PowerShell","powershell"],["SQL Server","sql server"],["Oracle","oracle"],["Git","git"],["TFS","tfs"],["SVN","svn"],["AI (Claude, Gemini)","claude|gemini"]],groups=[].slice.call(document.querySelectorAll("#jobs .grp")).reverse();
+    var h="<thead><tr><th scope=\"col\">Technology</th>";
+    PER.forEach(function(p,i){h+="<th scope=\"col\">"+p+"<small>"+E(NM[i])+"</small></th>";});
+    h+="</tr></thead><tbody>";
+    ROWS.forEach(function(r){
+      h+="<tr><th scope=\"row\"><button type=\"button\" class=\"mxb\" data-k=\""+r[1]+"\">"+E(r[0])+"</button></th>";
+      groups.forEach(function(g){
+        var c=[].slice.call(g.querySelectorAll("details.job")).filter(function(d){return hit(d,r[1]);}).length,l=c?(c<2?1:c<5?2:3):0;
+        h+="<td class=\"l"+l+"\"><span>"+(c?c+"<i class=\"sr\"> "+(c>1?"assignments":"assignment")+"</i>":"<i class=\"sr\">no assignment</i>")+"</span></td>";
+      });
+      h+="</tr>";
+    });
+    T.innerHTML=h+"</tbody>";
+    T.addEventListener("click",function(e){var b=e.target.closest(".mxb");if(!b)return;var k=b.getAttribute("data-k");applyF(k,b.textContent);fb.scrollIntoView({behavior:calm?"smooth":"auto",block:"center"});});
+  })();
   document.querySelectorAll('[data-count]').forEach(function(el){if(!calm)return;var n=+el.getAttribute('data-count'),t0=null;el.textContent='0';function st(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);}setTimeout(function(){requestAnimationFrame(st);},350);});
   addEventListener('beforeprint',function(){document.querySelectorAll('#jobs details').forEach(function(d){d.open=true;});});
   if("IntersectionObserver" in window){
