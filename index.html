@@ -212,6 +212,30 @@ body[data-sec="5"] .bg{filter:hue-rotate(-10deg)}
 #fbar.show{display:flex}
 #fbar button{font:600 .9rem var(--body);color:var(--accent);background:none;border:1px solid var(--accent);border-radius:999px;padding:.2rem .8rem;cursor:pointer}
 details.job[hidden],.grp[hidden]{display:none}
+section.contact{overflow-x:clip}
+/* pastilles proportionnelles + grille technologies par période */
+.chips li.w1{font-size:.8rem}
+.chips li.w2{font-size:.9rem;background:color-mix(in srgb,var(--accent) 16%,var(--accent-soft))}
+.chips li.w3{font-size:1rem;background:color-mix(in srgb,var(--accent) 34%,var(--accent-soft))}
+.chips li.w4{font-size:1.1rem;font-weight:600;background:color-mix(in srgb,var(--accent) 52%,var(--accent-soft))}
+.chips li.on{background:var(--accent);color:var(--on-accent)}
+.mx-wrap{margin-top:2rem;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.4rem}
+.mx-wrap h3{font-size:1.05rem;margin-bottom:.3rem}
+.mx-wrap p.note{margin:0 0 1rem;color:var(--muted);font-size:.9rem;max-width:44rem}
+.mx-scroll{overflow-x:auto;position:relative}
+.mx{border-collapse:separate;border-spacing:0 4px;width:100%;min-width:600px;font-size:.9rem}
+.mx th{font-weight:600;font-size:.78rem;color:var(--muted);text-align:center;padding:.1rem .25rem .4rem;vertical-align:bottom}
+.mx th small{display:block;font-weight:400;font-size:.72rem}
+.mx th[scope=row]{text-align:left;font-size:.9rem;font-weight:600;color:var(--ink);padding:0 .8rem 0 0;white-space:nowrap}
+.mx td{text-align:center;padding:0 2px}
+.mx td span{display:block;height:28px;line-height:28px;border-radius:6px;font-weight:600;font-size:.82rem}
+.mx td.l0 span{background:transparent;border:1px dashed var(--line)}
+.mx td.l1 span{background:var(--accent-soft);color:var(--ink)}
+.mx td.l2 span{background:color-mix(in srgb,var(--accent) 40%,var(--surface));color:var(--ink)}
+.mx td.l3 span{background:var(--accent);color:var(--on-accent)}
+.mx .mxb{font:inherit;color:inherit;background:none;border:0;padding:.1rem 0;cursor:pointer;text-align:left;border-bottom:1px dotted var(--muted)}
+.mx .mxb:hover{color:var(--accent)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -304,7 +328,7 @@ details.job[hidden],.grp[hidden]{display:none}
 <section class="s" id="competences">
   <div class="wrap">
     <h2>Compétences</h2>
-    <p class="sub">Cliquez sur une technologie pour ne voir que les missions qui l’ont utilisée.</p>
+    <p class="sub">Cliquez sur une technologie pour ne voir que les missions qui l’ont utilisée. La taille et la teinte des pastilles reflètent le nombre de missions.</p>
     <div class="skills">
       <div class="card rv"><h3>Microsoft 365 et SharePoint<span class="since">Depuis 2013</span></h3><ul class="chips"><li>SharePoint 2010 à SE</li><li>SharePoint Online</li><li>Power Platform</li><li>Power Apps</li><li>Power Automate</li><li>Entra ID</li><li>Timer Jobs</li><li>Workflow Manager</li></ul></div>
       <div class="card rv"><h3>Développement SharePoint<span class="since">Depuis 2013</span></h3><ul class="chips"><li>SPFx</li><li>React</li><li>Fluent UI</li><li>CSOM</li><li>JSOM</li><li>REST API</li><li>SharePoint Designer</li><li>PnP PowerShell</li><li>PowerShell</li></ul></div>
@@ -314,6 +338,7 @@ details.job[hidden],.grp[hidden]{display:none}
       <div class="card rv"><h3>Outils<span class="since">Depuis 2006</span></h3><ul class="chips"><li>Visual Studio</li><li>VS Code</li><li>Git</li><li>TFS</li><li>SVN</li></ul></div>
       <div class="card rv"><h3>IA et développement assisté<span class="since">Depuis 2026</span></h3><ul class="chips"><li>Claude</li><li>Gemini Code Assist</li><li>GSD</li><li>Agent Skills</li></ul></div>
     </div>
+    <div class="mx-wrap rv"><h3>Technologies par période</h3><p class="note">Chaque case indique le nombre de missions de la période qui ont utilisé la technologie. Cliquez sur une technologie pour filtrer le parcours.</p><div class="mx-scroll" tabindex="0" role="region" aria-label="Tableau des technologies utilisées par période"><table class="mx" id="mx"></table></div></div>
   </div>
 </section>
 
@@ -461,11 +486,13 @@ all.addEventListener("click",function(){
     document.querySelectorAll("#competences .chips li[data-k]").forEach(function(li){var on=!!k&&li.getAttribute("data-k")===k;li.classList.toggle("on",on);li.firstChild.setAttribute("aria-pressed",String(on));});
     if(k){var n=jd.filter(function(d){return !d.hidden;}).length;fb.innerHTML="<span>Filtre : <b>"+E(label)+"</b> · "+n+" mission"+(n>1?"s":"")+"</span><button type=\"button\" id=\"fclr\">Effacer le filtre</button>";fb.className="show";document.getElementById("fclr").addEventListener("click",function(){applyF(null);});}else{fb.className="";fb.innerHTML="";}
   }
+  var MX_MAX=1;document.querySelectorAll("#competences .chips li").forEach(function(li){var t=li.textContent,kk=K[t.toLowerCase()]||t.toLowerCase();MX_MAX=Math.max(MX_MAX,jd.filter(function(d){return hit(d,kk);}).length);});
   document.querySelectorAll("#competences .chips li").forEach(function(li){
     var tx=li.textContent,k=K[tx.toLowerCase()]||tx.toLowerCase();
     var n=jd.filter(function(d){return hit(d,k);}).length;
     if(!n)return;
     li.setAttribute("data-k",k);
+    var r=n/MX_MAX;li.classList.add(r<.15?"w1":r<.4?"w2":r<.7?"w3":"w4");
     li.innerHTML='<button type="button" class="chipb" aria-pressed="false" aria-label="'+E(tx).replace(/"/g,"&quot;")+' ('+n+' mission'+(n>1?'s':'')+')">'+E(tx)+'<small aria-hidden="true">'+n+'</small></button>';
     li.firstChild.addEventListener("click",function(){
       if(cur===k){applyF(null);return;}
@@ -473,6 +500,24 @@ all.addEventListener("click",function(){
       fb.scrollIntoView({behavior:calm?"smooth":"auto",block:"center"});
     });
   });
+  /* grille technologies par période */
+  (function(){
+    var T=document.getElementById("mx");if(!T)return;
+    var PER=["2006","2006–09","2009–12","2012–13","2013–17","2017–"],NM=["TIPS","Evatys","PHP Attitude","Global Soft Net","B&D","Segment Elite"],ROWS=[[".NET / C#",".net|c#"],["ASP.NET MVC","asp.net mvc"],["WPF","wpf"],["PHP / Joomla","php|joomla"],["JavaScript / jQuery","jquery|javascript"],["SharePoint","sharepoint"],["SPFx / React","spfx|react"],["Power Platform","power platform|power apps|power automate"],["PowerShell","powershell"],["SQL Server","sql server"],["Oracle","oracle"],["Git","git"],["TFS","tfs"],["SVN","svn"],["IA (Claude, Gemini)","claude|gemini"]],groups=[].slice.call(document.querySelectorAll("#jobs .grp")).reverse();
+    var h="<thead><tr><th scope=\"col\">Technologie</th>";
+    PER.forEach(function(p,i){h+="<th scope=\"col\">"+p+"<small>"+E(NM[i])+"</small></th>";});
+    h+="</tr></thead><tbody>";
+    ROWS.forEach(function(r){
+      h+="<tr><th scope=\"row\"><button type=\"button\" class=\"mxb\" data-k=\""+r[1]+"\">"+E(r[0])+"</button></th>";
+      groups.forEach(function(g){
+        var c=[].slice.call(g.querySelectorAll("details.job")).filter(function(d){return hit(d,r[1]);}).length,l=c?(c<2?1:c<5?2:3):0;
+        h+="<td class=\"l"+l+"\"><span>"+(c?c+"<i class=\"sr\"> "+(c>1?"missions":"mission")+"</i>":"<i class=\"sr\">aucune mission</i>")+"</span></td>";
+      });
+      h+="</tr>";
+    });
+    T.innerHTML=h+"</tbody>";
+    T.addEventListener("click",function(e){var b=e.target.closest(".mxb");if(!b)return;var k=b.getAttribute("data-k");applyF(k,b.textContent);fb.scrollIntoView({behavior:calm?"smooth":"auto",block:"center"});});
+  })();
   document.querySelectorAll('[data-count]').forEach(function(el){if(!calm)return;var n=+el.getAttribute('data-count'),t0=null;el.textContent='0';function st(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);}setTimeout(function(){requestAnimationFrame(st);},350);});
   addEventListener('beforeprint',function(){document.querySelectorAll('#jobs details').forEach(function(d){d.open=true;});});
   if("IntersectionObserver" in window){
