@@ -121,7 +121,6 @@ details.job summary::after{content:"";}
 .ibtn:hover,.ibtn:focus-visible{background:var(--accent);color:var(--on-accent);transform:translateY(-3px)}
 .ibtn::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 10px);left:50%;translate:-50% 4px;padding:.3rem .7rem;border-radius:8px;background:var(--ink);color:var(--bg);font:600 .8rem/1.2 var(--body);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,translate .2s}
 .ibtn:hover::after,.ibtn:focus-visible::after{opacity:1;translate:-50% 0}
-@media(hover:none){.ibtn{width:auto;height:48px;padding:0 1.1rem 0 .9rem;grid-auto-flow:column;gap:.5rem;border-radius:999px}.ibtn::after{position:static;translate:none;opacity:1;background:none;color:inherit;padding:0;font-size:.9rem}}
 footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
 
 /* animated background: halos following the sections + parallax grid */
@@ -213,3 +212,4 @@ section.contact{overflow-x:clip}
 .mx .mxb{font:inherit;color:inherit;background:none;border:0;padding:.1rem 0;cursor:pointer;text-align:left;border-bottom:1px dotted var(--muted)}
 .mx .mxb:hover{color:var(--accent)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:480px){.links{gap:.6rem}.ibtn{width:48px;height:48px}.ibtn svg{width:22px;height:22px}}
