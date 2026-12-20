@@ -1,0 +1,43 @@
+<!-- neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre neutre -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Aymen Jaouadi",
+ "jobTitle": "Consultant Senior .NET, SharePoint, Microsoft 365",
+ "description": "Team Leader et consultant senior .NET, SharePoint et Power Platform, 20 ans d’expérience.",
+ "url": "https://jaouadiaymen.github.io/",
+ "image": "https://jaouadiaymen.github.io/og.png",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Cergy",
+  "addressCountry": "FR"
+ },
+ "sameAs": [
+  "https://www.linkedin.com/in/ajaouadi/",
+  "https://github.com/jaouadiaymen"
+ ],
+ "knowsLanguage": [
+  "ar",
+  "fr",
+  "en"
+ ],
+ "alumniOf": {
+  "@type": "CollegeOrUniversity",
+  "name": "École Nationale d’Ingénieurs"
+ },
+ "knowsAbout": [
+  ".NET",
+  "C#",
+  "SharePoint",
+  "SharePoint Online",
+  "SPFx",
+  "React",
+  "Power Platform",
+  "Power Apps",
+  "Power Automate",
+  "PowerShell",
+  "SQL Server"
+ ]
+}
+</script>
